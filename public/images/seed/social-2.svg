@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#g)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="1060" cy="160" r="240" fill="#991B1B" opacity="0.22"/>
+  <circle cx="180" cy="620" r="180" fill="#991B1B" opacity="0.14"/>
+  <rect x="88" y="230" width="96" height="8" fill="#991B1B"/>
+  <text x="88" y="288" font-family="Georgia, serif" font-size="26" font-weight="bold" letter-spacing="4" fill="#FCA5A5">SOCIAL ISSUES</text>
+  <text x="88" y="368" font-family="Georgia, serif" font-size="54" font-weight="bold" fill="#FFFFFF">RURAL HEALTHCARE</text>
+  <text x="88" y="432" font-family="Arial, sans-serif" font-size="24" fill="#CBD5E1">NEW POLITICAL ERA  |  INDEPENDENT ANALYSIS. FEARLESS VOICES.</text>
+  <rect x="0" y="704" width="1280" height="16" fill="#991B1B"/>
+</svg>
